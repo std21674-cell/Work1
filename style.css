@@ -1,0 +1,20 @@
+body{
+    color:chocolate;
+    background: linear-gradient(top
+    rgb(36,194,5)
+    red
+    );
+
+}
+.name{
+    
+    font-family: IBM PIex Sans Thai;
+    font-size: medium ;
+    font-weight: 300;
+    color: red;
+}
+#name{
+    font-weight: bolder;
+    font-family: google sans;
+    color:brown;
+}
